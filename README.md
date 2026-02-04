@@ -13,4 +13,10 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+-->Location: Atlanta, GA, USA
+
+My Favorite Fluorophore/Metal-Isotope: Anything with a narrow emission
+
+Previous Coding Experience: minimal exposure to R; currently upskilling in Dean Lee's R for biologists course
+
+What I Hope to Get From This Course: Faster flow analysis AND the ability to identify phenotype signatures that correlate with clinical features that are missed by manual analysis AND learn a method that can integreate with data from other sources for analysis of data from the same human assayed by separate methods AND learn a method that can integrate with AI AND learn a faster way to match FlowSOM clusters to their likely cell type :)
